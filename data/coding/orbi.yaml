@@ -18,8 +18,8 @@ last_verified: null
 added: '2026-12-26'
 evidence:
 - url: https://orbi.build
-  quote: "Open source (AGPL-3.0), self-hosted, free forever."
+  quote: "Open source AGPL-3.0, self-host free"
   checked: '2026-12-26'
 - url: https://github.com/orbi-build/orbi
-  quote: "Orbi is an open-source software dark factory: a software delivery system for GitHub."
+  quote: "Orbi is an open-source **software dark factory**: a software delivery system for GitHub."
   checked: '2026-12-26'
